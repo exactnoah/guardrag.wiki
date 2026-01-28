@@ -6,6 +6,6 @@ https://ollama.com/
 <br>+<br>
 Mistral 7B: open-source, local only, compatible with Ollama, strong RAG performance, and CI friendly
 https://ollama.com/library/mistral%3A7b?utm_source=chatgpt.com
-<br>
+<br><br>
 Article with most of these:
 https://zilliz.com/tutorials/rag/haystack-and-milvus-and-mistral-7b-and-ollama-granite-embedding
